@@ -11,7 +11,6 @@ function en(inflector) {
   inflector.plural(/([ti])a$/i, "$1a");
   inflector.plural(/sis$/i, "ses");
   inflector.plural(/(?:([^f])fe|([lr])f)$/i, "$1$2ves");
-  inflector.plural(/(hive)$/i, "$1s");
   inflector.plural(/([^aeiouy]|qu)y$/i, "$1ies");
   inflector.plural(/(x|ch|ss|sh)$/i, "$1es");
   inflector.plural(/(matr|vert|ind)(?:ix|ex)$/i, "$1ices");
@@ -58,6 +57,7 @@ function en(inflector) {
   inflector.irregular("sex", "sexes");
   inflector.irregular("move", "moves");
   inflector.irregular("zombie", "zombies");
+  inflector.irregular("delta", "deltas");
 
   inflector.uncountable(
     "equipment",
