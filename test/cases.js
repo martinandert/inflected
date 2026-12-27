@@ -21,6 +21,7 @@ module.exports = {
     'movie'       : 'movies',
 
     'archive'     : 'archives',
+    'hive'        : 'hives',
 
     'index'       : 'indices',
 
@@ -42,6 +43,7 @@ module.exports = {
     'diagnosis_a' : 'diagnosis_as',
 
     'datum'       : 'data',
+    'delta'       : 'deltas',
     'medium'      : 'media',
     'stadium'     : 'stadia',
     'analysis'    : 'analyses',
